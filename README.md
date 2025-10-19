@@ -105,4 +105,3 @@ Dataset publik yang digunakan:
 
 ---
 
-📌 *Notebook `.ipynb` ini berisi pipeline lengkap mulai dari data cleaning, NLP preprocessing, visualisasi EDA, AI classification & summarization hingga rekomendasi actionable.*
